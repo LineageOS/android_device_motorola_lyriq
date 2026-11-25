@@ -128,3 +128,8 @@ on property:sys.boot_completed=1
     write /sys/devices/system/cpu/cpufreq/policy4/scaling_governor "schedutil"
     write /sys/devices/system/cpu/cpufreq/policy7/scaling_governor "schedutil"
     write /sys/devices/platform/soc/11270000.ufshci/clkgate_enable 0
+
+    # VM swap tuning
+    write /proc/sys/vm/page-cluster 0
+    write /proc/sys/vm/swappiness 50
+    write /sys/kernel/mm/swap/vma_ra_enabled true
