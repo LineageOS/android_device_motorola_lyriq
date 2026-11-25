@@ -4,3 +4,8 @@ masterclear.allow_retain_esim_profiles_after_fdr=true
 # Bluetooth
 bluetooth.device_id.vendor_id=0x0046
 bluetooth.device.class_of_device=90,2,12
+
+# ZRAM
+mmd.zram.comp_algorithm=lz4
+mmd.zram.enabled=true
+mmd.zram.size=40%
