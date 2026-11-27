@@ -348,6 +348,7 @@ debug.sf.high_fps_late_sf_phase_offset_ns=-9055556
 ro.surface_flinger.supports_background_blur=1
 ro.surface_flinger.enable_frame_rate_override=true
 ro.surface_flinger.ignore_hdr_camera_layers=true
+ro.surface_flinger.use_content_detection_for_refresh_rate=false
 ro.surface_flinger.max_frame_buffer_acquired_buffers=4
 ro.surface_flinger.set_idle_timer_ms=250
 ro.surface_flinger.set_touch_timer_ms=1000
