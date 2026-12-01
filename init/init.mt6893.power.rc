@@ -1,11 +1,11 @@
 on early-init
-    write /proc/sys/kernel/sched_pelt_multiplier 1
+    write /proc/sys/kernel/sched_pelt_multiplier 4
 
 on init
-    write /dev/cpuset/foreground/cpus 0-5
+    write /dev/cpuset/foreground/cpus 0-7
     write /dev/cpuset/foreground_window/cpus 0-6
     write /dev/cpuset/background/cpus 0-1
-    write /dev/cpuset/system-background/cpus 0-2
+    write /dev/cpuset/system-background/cpus 0-5
     write /dev/cpuset/top-app/cpus 0-7
 
     setprop dalvik.vm.dex2oat-cpu-set 2,3,4,5
