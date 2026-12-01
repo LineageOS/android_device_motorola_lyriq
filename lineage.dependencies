@@ -1,5 +1,9 @@
 [
   {
+    "type": "kernel",
+    "version": "6.6"
+  },
+  {
     "repository": "android_device_mediatek_sepolicy_vndr",
     "target_path": "device/mediatek/sepolicy_vndr"
   },
@@ -12,7 +16,19 @@
     "target_path": "hardware/motorola"
   },
   {
-    "repository": "android_device_motorola_lyriq-kernels",
-    "target_path": "device/motorola/lyriq-kernels"
+    "repository": "android_kernel_motorola_lyriq-modules",
+    "target_path": "kernel/platform/kernel-6.6/vendor/motorola/modules"
+  },
+  {
+    "repository": "android_kernel_motorola_lyriq-mediatek_modules",
+    "target_path": "kernel/platform/kernel-6.6/vendor/motorola/modules-mediatek"
+  },
+  {
+    "repository": "android_kernel_motorola_lyriq-motorola_modules",
+    "target_path": "kernel/platform/kernel-6.6/vendor/motorola/motorola-modules"
+  },
+  {
+    "repository": "android_kernel_build_bazel_mgk_rules",
+    "target_path": "kernel/platform/kernel-6.6/vendor/mediatek/bazel_mgk_rules"
   }
 ]
