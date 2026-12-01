@@ -133,6 +133,9 @@ blob_fixups: blob_fixups_user_type = {
         .clear_symbol_version('AHardwareBuffer_lockPlanes')
         .clear_symbol_version('AHardwareBuffer_release')
         .clear_symbol_version('AHardwareBuffer_unlock'),
+    'vendor/lib64/libgpu_aux.so': blob_fixup()
+        .sig_replace('f3 03 00 aa e8 07 00 f9 22 24 00 94', 'f3 03 00 aa e8 07 00 f9 1f 20 03 d5')
+        .sig_replace('f4 4f 42 a9 f6 57 41 a9 fd 7b c3 a8 92 23 00 14', 'f4 4f 42 a9 f6 57 41 a9 fd 7b c3 a8 c0 03 5f d6'),
     (
         'vendor/lib64/hw/audio.primary.mt6893.so',
         'vendor/lib64/android.hardware.bluetooth.audio-impl-mediatek.so',
