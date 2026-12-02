@@ -208,6 +208,10 @@ on boot
    chown system system /sys/class/power_supply/charger/moisture_detected
    chmod 0660 /sys/class/power_supply/charger/moisture_detected
 
+   # Charging
+   chown system system /sys/devices/platform/charger/power_supply/mtk-master-charger/constant_charge_current_max
+   chmod 0664 /sys/devices/platform/charger/power_supply/mtk-master-charger/constant_charge_current_max
+
     #set vibrator gain value
     chown system system /sys/class/leds/vibrator/gain
     chmod 0660 /sys/class/leds/vibrator/gain
