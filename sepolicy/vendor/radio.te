@@ -1,1 +1,2 @@
 set_prop(radio, system_mot_radio_prop)
+get_prop(radio, vendor_mot_prop)
