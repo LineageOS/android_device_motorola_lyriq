@@ -15,6 +15,7 @@ genfscon sysfs /ram u:object_r:vendor_sysfs_hw_revisions:s0
 genfscon sysfs /storage u:object_r:vendor_sysfs_hw_revisions:s0
 
 # Health
+genfscon sysfs /devices/platform/charger/power_supply/mtk-master-charger/constant_charge_current_max u:object_r:sysfs_power_supply:s0
 genfscon sysfs /devices/platform/soc/11f00000.i2c/i2c-5/5-0034/mt6360-chg.1.auto/power_supply/primary_chg/current_max u:object_r:sysfs_batteryinfo:s0
 genfscon sysfs /devices/platform/soc/11d02000.i2c/i2c-4/4-0038/power_supply/wireless/online u:object_r:sysfs_batteryinfo:s0
 genfscon sysfs /devices/platform/soc/11f00000.i2c/i2c-5/5-0034/mt6360-chg.1.auto/power_supply/primary_chg/online u:object_r:sysfs_batteryinfo:s0
