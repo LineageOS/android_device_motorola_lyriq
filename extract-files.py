@@ -45,9 +45,9 @@ lib_fixups: lib_fixups_user_type = {
 
 blob_fixups: blob_fixups_user_type = {
     'system_ext/priv-app/ImsService/ImsService.apk': blob_fixup()
-        .apktool_patch('patches/ImsService/'),
+        .apktool_patch('blob-patches/ImsService'),
     'system_ext/priv-app/MtkGbaService/MtkGbaService.apk': blob_fixup()
-        .apktool_patch('patches/GbaService'),
+        .apktool_patch('blob-patches/GbaService'),
     'system_ext/priv-app/LPPeService/LPPeService.apk': blob_fixup()
         .apktool_patch('blob-patches/LPPeService'),
     'system_ext/lib64/libimsma.so': blob_fixup()
